@@ -7,8 +7,8 @@
     Shell.FlyoutBehavior="Flyout"
     Shell.TabBarIsVisible="True"
     Title="Sistema Veterinario"
-    BackgroundColor="#e1614d"
-    FlyoutBackgroundColor="#8dd67a">
+    BackgroundColor="#008080"
+    FlyoutBackgroundColor="#ADD8E6">
     <Shell.TitleView>
         <StackLayout Orientation="Horizontal">
             <Label Text="Sistema Veterinario" TextColor="Black" FontSize="Header" FontFamily="Helvetica"/>
@@ -16,7 +16,7 @@
     </Shell.TitleView>
 
     <Shell.FlyoutHeader>
-        <VerticalStackLayout BackgroundColor="#8dd67a">
+        <VerticalStackLayout BackgroundColor="#ADD8E6">
             <Image Source="bullterrier.png" WidthRequest="206"/>
             <Label Text="Crashou PetShop" HorizontalOptions="Center" TextColor="#070F54"/>
         </VerticalStackLayout>

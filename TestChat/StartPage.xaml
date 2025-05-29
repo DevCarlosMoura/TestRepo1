@@ -1,7 +1,7 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="TestChat.StartPage"
-             Title="Pagina Inicial" BackgroundColor="#8dd67a" IconImageSource="americanbully.png">
+             Title="Pagina Inicial" BackgroundColor="#ADD8E6" IconImageSource="americanbully.png">
     <ScrollView>
         <Grid Padding="20" ColumnSpacing="20" RowSpacing="20">
             <Grid.RowDefinitions>
